@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Spotify UI Clone</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2 class="logo">Spotify</h2>
+    <ul>
+      <li>🏠 Home</li>
+      <li>🔍 Search</li>
+      <li>📚 Your Library</li>
+    </ul>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+    <h1>Good Afternoon</h1>
+
+    <div class="cards">
+      <div class="card">
+        <img src="https://picsum.photos/200" />
+        <h3>Liked Songs</h3>
+        <p>Playlist</p>
+      </div>
+
+      <div class="card">
+        <img src="https://picsum.photos/201" />
+        <h3>Top Hits</h3>
+        <p>Playlist</p>
+      </div>
+
+      <div class="card">
+        <img src="https://picsum.photos/202" />
+        <h3>Daily Mix</h3>
+        <p>Playlist</p>
+        <button class="play-btn"><play class="svg"></play></button>
+      </div>
+    </div>
+  </main>
+
+</div>
+
+<!-- Bottom Player -->
+<footer class="player">
+  <p>🎵 Song Name – Artist</p>
+  <button onclick="togglePlay()">▶ Play</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
